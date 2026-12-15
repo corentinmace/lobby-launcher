@@ -3,6 +3,14 @@
 // Kinds: "new", "improved", "fixed".
 window.CHANGELOG = [
   {
+    version: "0.13.1",
+    date: "2026-12-15",
+    title: "Shortcuts that match your keyboard",
+    changes: [
+      ["fixed", "The widget's keyboard shortcut now follows your keyboard layout. On AZERTY and other non-QWERTY keyboards, Ctrl + W was saved as Ctrl + Z and only worked with the Z key: record your shortcut again in Settings → Widget."],
+    ],
+  },
+  {
     version: "0.13.0",
     date: "2026-12-15",
     title: "Your controller's battery, always in sight",
