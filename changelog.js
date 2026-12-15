@@ -3,6 +3,16 @@
 // Kinds: "new", "improved", "fixed".
 window.CHANGELOG = [
   {
+    version: "0.13.0",
+    date: "2026-12-15",
+    title: "Your controller's battery, always in sight",
+    changes: [
+      ["new", "A battery widget shows your controller's charge in a small pill that stays above your games: a lightning bolt while it charges, red when it runs low. Works with Xbox controllers, DualSense and DualShock 4. Turn it on in Settings → Widget, then drag it wherever you like."],
+      ["new", "Show or hide it whenever you want with a keyboard shortcut or a controller button combination of your choice, even in the middle of a game. Lobby never takes the controller away from your game to listen for it."],
+      ["fixed", "A DualSense connected over Bluetooth could send a phantom \"up\" press to Lobby's menus."],
+    ],
+  },
+  {
     version: "0.12.3",
     date: "2026-12-15",
     title: "Steam sign-in works again",
