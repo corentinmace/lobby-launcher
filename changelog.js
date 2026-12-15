@@ -3,6 +3,14 @@
 // Kinds: "new", "improved", "fixed".
 window.CHANGELOG = [
   {
+    version: "0.12.3",
+    date: "2026-12-15",
+    title: "Steam sign-in works again",
+    changes: [
+      ["fixed", "Signing in to Steam from Settings → Accounts works again. Since a change on Steam's side in early December, the sign-in window stayed open after you signed in and Lobby never got your account."],
+    ],
+  },
+  {
     version: "0.12.2",
     date: "2026-11-22",
     title: "Right where you left off",
