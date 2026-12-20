@@ -3,6 +3,14 @@
 // Kinds: "new", "improved", "fixed".
 window.CHANGELOG = [
   {
+    version: "0.14.0",
+    date: "2026-12-20",
+    title: "A heads-up before your controller dies",
+    changes: [
+      ["new", "The battery widget can show itself when your controller runs low: hide it, keep playing, and it comes back on its own once the charge drops to the level you picked (5 to 50 %), unless the controller is charging. Turn it on in Settings → Widget."],
+    ],
+  },
+  {
     version: "0.13.1",
     date: "2026-12-15",
     title: "Shortcuts that match your keyboard",
